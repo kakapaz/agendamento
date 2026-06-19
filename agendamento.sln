@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37327.17
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "agendamento", "agendamento\agendamento.fsproj", "{F9F4BC53-E17B-40FB-875A-DABAEEC553E3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9F4BC53-E17B-40FB-875A-DABAEEC553E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9F4BC53-E17B-40FB-875A-DABAEEC553E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9F4BC53-E17B-40FB-875A-DABAEEC553E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9F4BC53-E17B-40FB-875A-DABAEEC553E3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0638F2F4-CE6B-499F-8F23-6E4D5B148C8A}
+	EndGlobalSection
+EndGlobal
